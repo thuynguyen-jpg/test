@@ -19,11 +19,11 @@ $charMap = [
     "!" => "exclamationmark.png",
     "." => "period.png",
     "," => "comma.png",
-    "-" => "dash.png",
+    "-" => "hyphen.png",
     "+" => "plus.png",
     "=" => "equal.png",
     "/" => "slash.png",
-    "\\"=> "backslash.png",
+    "\\"=> "backwardslash.png",
     ":" => "colon.png",
     ";" => "semicolon.png",
     "'" => "apostrophe.png",
@@ -99,3 +99,4 @@ for ($i=1; $i<=4; $i++) {
 header("Content-Type: image/png");
 imagepng($bg);
 imagedestroy($bg);
+
